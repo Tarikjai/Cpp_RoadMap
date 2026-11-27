@@ -45,10 +45,8 @@ void PrintSumRows(int arr[3][3], int Rows, int Column) {
 
 	for (int i = 0; i < Rows; i++) {
 
-
 		cout << " Cols " << i + 1 << " Sum = " << SumCols(arr, 3, i);
 		cout << endl;
-
 	}
 
 }
