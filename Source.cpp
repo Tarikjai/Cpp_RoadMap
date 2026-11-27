@@ -4,64 +4,66 @@
 
 using namespace std;
 
-void GenerateRandomMatrix(int Matrix[3][3], int rows, int cols) {
-	for (int i = 0; i < rows; i++) {
-		for (int j = 0; j < cols; j++) {
-			Matrix[i][j] = MyLib::RandomNumber(1, 5);
+
+void FillMatrixWithRandomNumbers(int arr[3][3], int Rows, int Column) {
+
+	for (int i = 0; i < Rows; i++) {
+		for (int j = 0; j < Column; j++) {
+			arr[i][j] = MyLib::RandomNumber(1, 5);
 		}
+
 	}
+
 }
-void PrintMatrix(int Matrix[3][3], int rows, int cols) {
-	cout << "The following is a 3x3 random Matrix:" << endl;
-	for (int i = 0; i < rows; i++) {
-		for (int j = 0; j < cols; j++) {
-			cout << setw(4) << Matrix[i][j];
+void PrintMatrix(int arr[3][3], int Rows, int Column) {
+
+	for (int i = 0; i < Rows; i++) {
+		for (int j = 0; j < Column; j++) {
+			cout << setw(3) << arr[i][j] << "   ";
 		}
 		cout << endl;
+
 	}
+
 }
 
 
-int SumRows(int Matrix[3][3], int rows, int cols) {
-	int Sum = 0;
-	for (int j = 0; j < cols; j++) {
-		Sum += Matrix[rows][j];
+
+int SumCols(int arr[3][3], int rows, int Column) {
+
+	int sum = 0;
+	for (int i = 0; i <= rows - 1; i++) {
+		sum += arr[i][Column];
 	}
-	return Sum;
+	return sum;
 }
 
 
-void fillSumArray(int Matrix[3][3], int sumArr[3]) {
-	  
-	for (int i = 0; i < 3; i++) {
-		
-		sumArr[i] = SumRows(Matrix, i, 3);
+void PrintSumRows(int arr[3][3], int Rows, int Column) {
+
+	cout << "\nThe following are the sum  for each Cols in the matrix :\n";
+
+	for (int i = 0; i < Rows; i++) {
+
+
+		cout << " Cols " << i + 1 << " Sum = " << SumCols(arr, 3, i);
 		cout << endl;
+
 	}
+
 }
-
-void PrintRowSum(int sumArr[3]) {
-	cout << "The following ar e the sum of each row in the matrix :" << endl;
-	for (int i = 0; i < 3; i++) {
-
-		cout << "Row " << i + 1 << " sum = " << sumArr[i];
-
-		cout << endl;
-	}
-}
-
 
 
 int main() {
-	int Matrix[3][3];
-	int sumArr[3];
+
+	int arr[3][3];
 
 
-	GenerateRandomMatrix(Matrix,3, 3);
-	PrintMatrix(Matrix, 3, 3);
+	FillMatrixWithRandomNumbers(arr, 3, 3);
+	cout << "\n The following is a random matrix:\n";
+	PrintMatrix(arr, 3, 3);
 
 
-	fillSumArray(Matrix, sumArr);
+	PrintSumRows(arr, 3, 3);
 
-	PrintRowSum(sumArr);
 }
