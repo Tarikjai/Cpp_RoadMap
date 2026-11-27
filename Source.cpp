@@ -9,12 +9,13 @@ void FillMatrixWithRandomNumbers(int arr[3][3], int Rows, int Column) {
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			arr[i][j] = MyLib::RandomNumber(1, 5);
+			arr[i][j] = MyLib::RandomNumber(1, 4);
 		}
 
 	}
 
 }
+
 void PrintMatrix(int arr[3][3], int Rows, int Column) {
 
 	for (int i = 0; i < Rows; i++) {
@@ -22,11 +23,8 @@ void PrintMatrix(int arr[3][3], int Rows, int Column) {
 			cout << setw(3) << arr[i][j] << "   ";
 		}
 		cout << endl;
-
 	}
-
 }
-
 
 
 int SumCols(int arr[3][3], int rows, int Column) {
@@ -39,29 +37,45 @@ int SumCols(int arr[3][3], int rows, int Column) {
 }
 
 
-void PrintSumRows(int arr[3][3], int Rows, int Column) {
+void FillColsSum(int arr[3][3], int arrSum[3]) {
+
+	for (int i = 0; i < 3; i++) {
+		 
+
+			arrSum[i] = SumCols(arr, 3, i);
+		}
+	 
+}
+
+
+void PrintSumRows(int arrSum[3]) {
 
 	cout << "\nThe following are the sum  for each Cols in the matrix :\n";
 
-	for (int i = 0; i < Rows; i++) {
+	for (int i = 0; i < 3; i++) {
 
-		cout << " Cols " << i + 1 << " Sum = " << SumCols(arr, 3, i);
+		cout << " Cols " << i + 1 << " Sum = " << arrSum[i];
 		cout << endl;
 	}
 
 }
 
 
+
+
 int main() {
 
-	int arr[3][3];
+	int Matrix[3][3];
+	int arrSum[3];
 
-
-	FillMatrixWithRandomNumbers(arr, 3, 3);
+	FillMatrixWithRandomNumbers(Matrix, 3, 3);
 	cout << "\n The following is a random matrix:\n";
-	PrintMatrix(arr, 3, 3);
+	PrintMatrix(Matrix, 3, 3);
 
 
-	PrintSumRows(arr, 3, 3);
+	FillColsSum(Matrix, arrSum);
+	
+
+	PrintSumRows(arrSum);
 
 }

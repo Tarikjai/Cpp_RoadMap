@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cpp_RoadMap\\x64\\Debug\\05_SumEachCol_InArrray.obj",
+            "outputs": [
+                "Cpp_RoadMap\\x64\\Debug\\05_SumEachCol_InArrray.cpp.obj.dt.module.json",
+                "Cpp_RoadMap\\x64\\Debug\\05_SumEachCol_InArrray.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
