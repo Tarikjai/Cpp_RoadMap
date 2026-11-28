@@ -5,20 +5,31 @@
 using namespace std;
 
 
-void FillMatrixWithRandomNumbers(int arr[3][3], int Rows, int Column) {
+void FillMatrixWithNumbers(int Matrix1[3][3], int Rows, int Column) {
 	int counter = 1;
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			arr[i][j] = counter++;
+			Matrix1[i][j] = counter++;
 		}
 	}
 }
 
-void PrintMatrix(int arr[3][3], int Rows, int Column) {
+void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			cout << setw(3) << arr[i][j] << "   ";
+			cout << setw(3) << Matrix1[i][j] << "   ";
+		}
+		cout << endl;
+	}
+}
+
+
+void TransposMatrix(int Matrix1[3][3], int Matrix2[3][3], int Rows, int Column) {
+
+	for (int i = 0; i < Rows; i++) {
+		for (int j = 0; j < Column; j++) {
+			Matrix2[j][i]  =  Matrix1[i][j]  ;
 		}
 		cout << endl;
 	}
@@ -28,23 +39,19 @@ void PrintMatrix(int arr[3][3], int Rows, int Column) {
 
 
 
-
-
- 
-
-
-
-
 int main() {
 
-	int Matrix[3][3];
-	int arrSum[3];
+	int Matrix1[3][3];
+	int Matrix2[3][3];
 
-	FillMatrixWithRandomNumbers(Matrix, 3, 3);
-	cout << "\n The following is a random matrix:\n";
-	PrintMatrix(Matrix, 3, 3);
+	FillMatrixWithNumbers(Matrix1, 3, 3);
+	cout << "\n The following is an ordered matrix:\n";
+	PrintMatrix(Matrix1, 3, 3);
 
+	TransposMatrix(Matrix1, Matrix2, 3, 3);
 
+	cout << "\n The following is a transposed matrix:\n";
+	PrintMatrix(Matrix2, 3, 3);
 	 
 
 }

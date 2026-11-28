@@ -5,7 +5,7 @@
 using namespace std;
 
 
-void FillMatrixWithRandomNumbers(int arr[3][3], int Rows, int Column) {
+void FillMatrixWithNumbers(int arr[3][3], int Rows, int Column) {
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
@@ -60,7 +60,7 @@ int main() {
 	int arr[3][3];
 
 
-	FillMatrixWithRandomNumbers(arr, 3, 3);
+	FillMatrixWithNumbers(arr, 3, 3);
 	cout << "\n The following is a random matrix:\n";
 	PrintMatrix(arr, 3, 3);
 

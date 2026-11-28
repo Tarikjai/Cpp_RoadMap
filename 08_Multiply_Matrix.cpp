@@ -4,7 +4,7 @@
 
 using namespace std;
 
-void FillMatrixWithRandomNumbers(int arr1[3][3], int Rows, int Cols) {
+void FillMatrixWithNumbers(int arr1[3][3], int Rows, int Cols) {
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Cols; j++) {
@@ -41,11 +41,11 @@ int main() {
 	int arr1[3][3],  arr2[3][3],	 MatrixResult[3][3];
 
 
-	FillMatrixWithRandomNumbers(arr1, 3, 3);
+	FillMatrixWithNumbers(arr1, 3, 3);
 	cout << "Matrix1: " << endl;
 	Print3x3Matrix(arr1, 3, 3);
 
-	FillMatrixWithRandomNumbers(arr2, 3, 3);
+	FillMatrixWithNumbers(arr2, 3, 3);
 	cout << "\nMatrix1: " << endl;
 	Print3x3Matrix(arr2, 3, 3);
 	

@@ -9,7 +9,7 @@ int RandomNumber(int From, int To) {
 	return RandomNumber;
 }
 
-void FillMatrixWithRandomNumbers(int arr[3][3], int Rows, int Cols) {
+void FillMatrixWithNumbers(int arr[3][3], int Rows, int Cols) {
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Cols; j++) {
@@ -46,7 +46,7 @@ int main() {
 
 	int arr[3][3];
 
-	FillMatrixWithRandomNumbers(arr, 3, 3);
+	FillMatrixWithNumbers(arr, 3, 3);
 
 	PrintMatrix(arr, 3, 3);
 
