@@ -29,7 +29,7 @@ void TransposMatrix(int Matrix1[3][3], int Matrix2[3][3], int Rows, int Column) 
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			Matrix2[j][i]  =  Matrix1[i][j]  ;
+			Matrix2[i][j]  =  Matrix1[j][i]  ;
 		}
 		cout << endl;
 	}
