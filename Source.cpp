@@ -26,7 +26,6 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 
  
 
- 
 
 
 int SumMattrix(int Matrix1[3][3], int Rows, int Column) {
@@ -54,7 +53,7 @@ int main() {
 	PrintMatrix(Matrix1, 3, 3);
 	 
 
-	cout << "\Sum of Matrix 1 = :\n" << SumMattrix( Matrix1,  3,  3);
+	cout << "\Sum of Matrix 1 = \n" << SumMattrix( Matrix1,  3,  3);
  
 
 }
