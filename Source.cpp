@@ -24,16 +24,24 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	}
 }
 
+ 
 
-void PrintMiddleRow(int Matrix1[3][3],  int Rows, int Column) {
+ 
 
-	for (int i = 0; i < Rows/2; i++) {
+
+int SumMattrix(int Matrix1[3][3], int Rows, int Column) {
+	
+	int sum = 0;
+	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			printf(" %0*d ", 2, Matrix1[i][j]);
+			sum += Matrix1[i][j];
 		}
 		cout << endl;
 	}
+	return sum;
+
 }
+
 
 
 int main() {
@@ -46,11 +54,7 @@ int main() {
 	PrintMatrix(Matrix1, 3, 3);
 	 
 
-	cout << "\nMiddle row :\n";
-
-	PrintMiddleRow(Matrix1, 3, 3);
-
-
-	 
+	cout << "\Sum of Matrix 1 = :\n" << SumMattrix( Matrix1,  3,  3);
+ 
 
 }
