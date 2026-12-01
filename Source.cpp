@@ -4,7 +4,6 @@
 
 using namespace std;
 
-
 void FillMatrixWithNumbers(int Matrix1[3][3], int Rows, int Column) {
  
 	for (int i = 0; i < Rows; i++) {
@@ -24,27 +23,25 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	}
 }
 
-int SumMattrix(int Matrix1[3][3], int Rows, int Column) {
+bool SumCheckTypicalMattrix(int Matrix1[3][3], int Matrix2[3][3], int Rows, int Column) {
 	
-	int sum = 0;
+	 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
-			sum += Matrix1[i][j];
+			if (Matrix1[i][j] != Matrix2[i][j]) {
+
+				return false;
+		 }
+			
 		}
 
 	}
-	return sum;
+	return true;
 
 }
 
 
-bool checkEqual(int Matrix1[3][3], int Matrix2[3][3], int Rows, int Column) {
-	return SumMattrix(Matrix1, Rows, Column) == SumMattrix(Matrix2, Rows, Column);
-	 
-	 
  
-}
-
 
 int main() {
 	int Matrix1[3][3];
@@ -59,11 +56,11 @@ int main() {
 	cout << "\nMatrix2 :\n";
 	PrintMatrix(Matrix2, 3, 3);
 	 
-	if (checkEqual(Matrix1, Matrix2, 3, 3)) {
-		cout << "\nMatrix are equal\n";
+	if (SumCheckTypicalMattrix(Matrix1, Matrix2, 3, 3)) {
+		cout << "\nMatrix are Typical\n";
 	}
 	else {
-		cout << "\nMatrix not equal\n";
+		cout << "\nMatrix NOT Typical\n";
 	}
 }
 
