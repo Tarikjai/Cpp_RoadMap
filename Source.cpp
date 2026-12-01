@@ -24,9 +24,6 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	}
 }
 
-
-
-
 int SumMattrix(int Matrix1[3][3], int Rows, int Column) {
 	
 	int sum = 0;
@@ -34,25 +31,39 @@ int SumMattrix(int Matrix1[3][3], int Rows, int Column) {
 		for (int j = 0; j < Column; j++) {
 			sum += Matrix1[i][j];
 		}
-		cout << endl;
+
 	}
 	return sum;
 
 }
 
 
+bool checkEqual(int Matrix1[3][3], int Matrix2[3][3], int Rows, int Column) {
+	return SumMattrix(Matrix1, Rows, Column) == SumMattrix(Matrix2, Rows, Column);
+	 
+	 
+ 
+}
+
 
 int main() {
-
 	int Matrix1[3][3];
+	int Matrix2[3][3];
  
 	FillMatrixWithNumbers(Matrix1, 3, 3);
+	FillMatrixWithNumbers(Matrix2, 3, 3);
+
  
 	cout << "\nMatrix1 :\n";
 	PrintMatrix(Matrix1, 3, 3);
+	cout << "\nMatrix2 :\n";
+	PrintMatrix(Matrix2, 3, 3);
 	 
-
-	cout << "\Sum of Matrix 1 = \n" << SumMattrix( Matrix1,  3,  3);
- 
-
+	if (checkEqual(Matrix1, Matrix2, 3, 3)) {
+		cout << "\nMatrix are equal\n";
+	}
+	else {
+		cout << "\nMatrix not equal\n";
+	}
 }
+

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cpp_RoadMap\\x64\\Debug\\11_Check_Matrice_Equality.obj",
+            "outputs": [
+                "Cpp_RoadMap\\x64\\Debug\\11_Check_Matrice_Equality.cpp.obj.dt.module.json",
+                "Cpp_RoadMap\\x64\\Debug\\11_Check_Matrice_Equality.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
