@@ -24,7 +24,6 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	}
 }
 
- 
 
 
 
