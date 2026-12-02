@@ -4,14 +4,14 @@
 
 using namespace std;
  
-void FillMatrixWithNumbers(int Matrix1[3][3], int Rows, int Column) {
+/*void FillMatrixWithNumbers(int Matrix1[3][3], int Rows, int Column) {
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
 			Matrix1[i][j] = MyLib::RandomNumber(1,15);
 		}
 	}
 }
- 
+ */
 void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Column; j++) {
@@ -21,52 +21,49 @@ void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
 	}
 }
  
-int CounterZero(int Matrix1[3][3],  int Rows, int Column) {
-	
-	int Counter = 0;
-	
-	for (int i = 0; i < Rows; i++) {
-		for (int j = 0; j < Column; j++) {
-			if (0 == Matrix1[i][j]) {
-				Counter++;
-			}
-		}
-	}
-	return Counter;
-} 
 
-int CounterPositif(int Matrix1[3][3], int Rows, int Column) {
+int CountNumberInMatrix(int Matrix1[3][3], int Rows, int Cols) {
 
-	int Counter = 0;
+	int counter = 0;
 
 	for (int i = 0; i < Rows; i++) {
-		for (int j = 0; j < Column; j++) {
-			if (0 != Matrix1[i][j]) {
-				Counter++;
+		for (int j = 0; j < Rows; j++) {
+
+			if (Matrix1[i][j] == 0) {
+				counter++;
 			}
+
 		}
 	}
-	return Counter;
+
+	return counter;
 }
+
 
 bool CheckSparce(int Matrix1[3][3], int Rows, int Column) {
-	return  CounterZero(Matrix1, 3, 3) > CounterPositif(Matrix1, 3, 3);
+
+	short   CaseNumber = Rows * Column;
+
+	return (CountNumberInMatrix(Matrix1, 3, 3)   > (CaseNumber / 2));
+
 }
 
+
+
 int main() {
-	int Matrix1[3][3] = { { 1,0,0 },{ 0,1,0 },{ 0,0,2 } };
+	int Matrix1[3][3] = { { 1,0,0 },{ 0,1,0 },{ 2,2,1 } };
  
-	FillMatrixWithNumbers(Matrix1, 3, 3);
+	//FillMatrixWithNumbers(Matrix1, 3, 3);
 	 
 	cout << "\nMatrix1 :\n";
 	PrintMatrix(Matrix1, 3, 3);
 	
 
 	if (CheckSparce(Matrix1, 3, 3)) {
-		cout << "\nMatrix is Sparce :\n";
+		cout << "\nMatrix is Sparce \n";
 	}
 	else {
-		cout << "\nMatrix is Not Sparce :\n";
+		cout << "\nMatrix is Not Sparce \n";
 	}
 }
 
