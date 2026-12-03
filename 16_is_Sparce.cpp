@@ -19,7 +19,7 @@ void Print3x3Matrix(int Arr[3][3], int Rows, int Cols) {
 
 
 
-int CountNumberInMatrix(int Matrix1[3][3], int Rows, int Cols, int CountNumber) {
+int SearchNumberInMatrix(int Matrix1[3][3], int Rows, int Cols, int CountNumber) {
 	int counter = 0;
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Rows; j++) {
@@ -40,7 +40,7 @@ bool IsSparseMatrix(int Matrix1[3][3], int Rows, int Cols) {
 	short NomberOfNumbers = Rows * Cols;
 
 
-	return ((CountNumberInMatrix(Matrix1, Rows, Cols, 0) >= NomberOfNumbers / 2));
+	return ((SearchNumberInMatrix(Matrix1, Rows, Cols, 0) >= NomberOfNumbers / 2));
 }
 
 

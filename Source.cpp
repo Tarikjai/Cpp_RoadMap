@@ -3,67 +3,68 @@
 #include "MyLib.h"
 
 using namespace std;
- 
-/*void FillMatrixWithNumbers(int Matrix1[3][3], int Rows, int Column) {
+
+void FillMatrixWithNumbers(int Arr[3][3], int Rows, int Cols) {
 	for (int i = 0; i < Rows; i++) {
-		for (int j = 0; j < Column; j++) {
-			Matrix1[i][j] = MyLib::RandomNumber(1,15);
+		for (int j = 0; j < Cols; j++) {
+			Arr[i][j] = MyLib::RandomNumber(1, 11);
 		}
 	}
 }
- */
-void PrintMatrix(int Matrix1[3][3], int Rows, int Column) {
+void Print3x3Matrix(int Arr[3][3], int Rows, int Cols) {
+
 	for (int i = 0; i < Rows; i++) {
-		for (int j = 0; j < Column; j++) {
-			printf(" %0*d ", 2, Matrix1[i][j]);
+		for (int j = 0; j < Cols; j++) {
+			//cout << setw(3) << arr[i][j] << "  ";
+			printf(" %0*d   ", 2, Arr[i][j]);
 		}
 		cout << endl;
 	}
+
 }
- 
 
-int CountNumberInMatrix(int Matrix1[3][3], int Rows, int Cols) {
 
-	int counter = 0;
+
+bool SearchNumberInMatrix(int Matrix1[3][3], int Rows, int Cols, int CountNumber) {
+
+	 
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Rows; j++) {
 
-			if (Matrix1[i][j] == 0) {
-				counter++;
+			if (Matrix1[i][j] == CountNumber) {
+				return true;
 			}
 
 		}
 	}
 
-	return counter;
+	return false;
 }
 
 
-bool CheckSparce(int Matrix1[3][3], int Rows, int Column) {
-
-	short   CaseNumber = Rows * Column;
-
-	return (CountNumberInMatrix(Matrix1, 3, 3)   > (CaseNumber / 2));
-
-}
 
 
 
 int main() {
-	int Matrix1[3][3] = { { 1,0,0 },{ 0,1,0 },{ 2,2,1 } };
- 
-	//FillMatrixWithNumbers(Matrix1, 3, 3);
-	 
-	cout << "\nMatrix1 :\n";
-	PrintMatrix(Matrix1, 3, 3);
-	
+	int Matrix1[3][3];
 
-	if (CheckSparce(Matrix1, 3, 3)) {
-		cout << "\nMatrix is Sparce \n";
+	FillMatrixWithNumbers(Matrix1, 3, 3);
+
+	cout << "Matrix1: " << endl;
+	Print3x3Matrix(Matrix1, 3, 3);
+
+	int NumberSearched = MyLib::AskNumber("\nEnter the number to look for it in matrix? ");
+
+	 
+
+	if (SearchNumberInMatrix(Matrix1, 3, 3, NumberSearched)) {
+		cout << "\nYes, the number "<< NumberSearched <<"  Exist";
 	}
 	else {
-		cout << "\nMatrix is Not Sparce \n";
+		cout << "\nNo the number does not exist";
 	}
-}
 
+
+	system("pause>0");
+}
