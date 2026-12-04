@@ -4,67 +4,67 @@
 
 using namespace std;
 
-void FillMatrixWithNumbers(int Arr[3][3], int Rows, int Cols) {
+/*void FillMatrixWithNumbers(int Arr[3][3], int Rows, int Cols) {
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Cols; j++) {
 			Arr[i][j] = MyLib::RandomNumber(1, 11);
 		}
 	}
 }
-void Print3x3Matrix(int Arr[3][3], int Rows, int Cols) {
+*/
 
-	for (int i = 0; i < Rows; i++) {
+void Print3x3Matrix(int Arr[3][3], int Rows, int Cols){
+	 for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Cols; j++) {
 			//cout << setw(3) << arr[i][j] << "  ";
 			printf(" %0*d   ", 2, Arr[i][j]);
 		}
-		cout << endl;
-	}
-
+			cout << endl;
+	 }
 }
 
-
-
-bool SearchNumberInMatrix(int Matrix1[3][3], int Rows, int Cols, int CountNumber) {
-
-	 
+int MinimumNumber(int Matrix1[3][3], int Rows, int Cols) {
+	int MinNumber = Matrix1[1][1];
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Rows; j++) {
-
-			if (Matrix1[i][j] == CountNumber) {
-				return true;
+			if (Matrix1[i][j] <= MinNumber) {
+				MinNumber = Matrix1[i][j];
 			}
-
 		}
 	}
-
-	return false;
+	return MinNumber;
 }
 
 
+int MaximumNumber(int Matrix1[3][3],  int Rows, int Cols) {
+	int MaxNumber = Matrix1[1][1];
+
+	for (int i = 0; i < Rows; i++) {
+		for (int j = 0; j < Rows; j++) {
+			if (Matrix1[i][j] >= MaxNumber) {
+				MaxNumber = Matrix1[i][j];
+			}
+		}
+	}
+	return MaxNumber;
+}
 
 
 
 int main() {
-	int Matrix1[3][3];
+	int Matrix1[3][3] = { { 77,5,12 },{ 22,20,45 },{ 6,8,9 } };
+ 
 
-	FillMatrixWithNumbers(Matrix1, 3, 3);
+ 
 
 	cout << "Matrix1: " << endl;
 	Print3x3Matrix(Matrix1, 3, 3);
+/*	cout << "Matrix2: " << endl;
+	Print3x3Matrix(Matrix2, 3, 3);
 
-	int NumberSearched = MyLib::AskNumber("\nEnter the number to look for it in matrix? ");
-
-	 
-
-	if (SearchNumberInMatrix(Matrix1, 3, 3, NumberSearched)) {
-		cout << "\nYes, the number "<< NumberSearched <<"  Exist";
-	}
-	else {
-		cout << "\nNo the number does not exist";
-	}
-
-
+	*/
+	cout << "Minimum Number " << MinimumNumber(Matrix1, 3, 3);
+	cout << "\nMaximum Number " << MaximumNumber(Matrix1, 3, 3);
 	system("pause>0");
 }

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cpp_RoadMap\\x64\\Debug\\08_Multiply_Matrix.obj",
+            "outputs": [
+                "Cpp_RoadMap\\x64\\Debug\\08_Multiply_Matrix.cpp.obj.dt.module.json",
+                "Cpp_RoadMap\\x64\\Debug\\08_Multiply_Matrix.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
