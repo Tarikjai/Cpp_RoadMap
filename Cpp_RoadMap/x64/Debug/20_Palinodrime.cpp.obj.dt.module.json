@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Cpp_RoadMap\\x64\\Debug\\20_Palinodrime.obj",
+            "outputs": [
+                "Cpp_RoadMap\\x64\\Debug\\20_Palinodrime.cpp.obj.dt.module.json",
+                "Cpp_RoadMap\\x64\\Debug\\20_Palinodrime.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

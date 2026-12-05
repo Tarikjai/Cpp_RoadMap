@@ -36,7 +36,6 @@ int MinimumNumber(int Matrix1[3][3], int Rows, int Cols) {
 	return MinNumber;
 }
 
-
 int MaximumNumber(int Matrix1[3][3],  int Rows, int Cols) {
 	int MaxNumber = Matrix1[1][1];
 
@@ -50,21 +49,16 @@ int MaximumNumber(int Matrix1[3][3],  int Rows, int Cols) {
 	return MaxNumber;
 }
 
-
-
 int main() {
-	int Matrix1[3][3] = { { 77,5,12 },{ 22,20,45 },{ 6,8,9 } };
- 
-
- 
+	int Matrix1[3][3] = { { 1,2,1 },{ 5,5,5 },{ 7,3,7 } };
+	int Matrix2[3][3] = { { 1,2,1 },{ 5,5,5 },{ 7,3,8 } };
 
 	cout << "Matrix1: " << endl;
 	Print3x3Matrix(Matrix1, 3, 3);
-/*	cout << "Matrix2: " << endl;
+	cout << "Matrix2: " << endl;
 	Print3x3Matrix(Matrix2, 3, 3);
 
-	*/
-	cout << "Minimum Number " << MinimumNumber(Matrix1, 3, 3);
-	cout << "\nMaximum Number " << MaximumNumber(Matrix1, 3, 3);
+	cout << "Minimum Number :" << MinimumNumber(Matrix1, 3, 3);
+	cout << "\nMaximum Number :" << MaximumNumber(Matrix1, 3, 3);
 	system("pause>0");
 }
