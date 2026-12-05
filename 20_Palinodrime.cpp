@@ -21,7 +21,7 @@ void Print3x3Matrix(int Arr[3][3], int Rows, int Cols) {
 
 bool CheckPalindrome(int Matrix1[3][3], int Rows, int Cols) {
 
-	int Minimum = Matrix1[0][0];
+	
 
 	for (int i = 0; i < Rows; i++) {
 		for (int j = 0; j < Cols / 2; j++) {
