@@ -237,9 +237,6 @@
     <ClCompile Include="22_Fibonacci_recursion.cpp">
       <Filter>Resource Files\Level_07</Filter>
     </ClCompile>
-    <ClCompile Include="Source.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="23_PrintFirstLettersFromEachWord.cpp">
       <Filter>Resource Files\Level_07</Filter>
     </ClCompile>
@@ -278,6 +275,9 @@
     </ClCompile>
     <ClCompile Include="36_countEach_Word.cpp">
       <Filter>Resource Files\Level_07</Filter>
+    </ClCompile>
+    <ClCompile Include="sourcee.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
