@@ -5,17 +5,17 @@
 using namespace std;
 
 
-void PrintFibonacciSeries(short counter) {
-	int FebNumber = 1;
-	int Prev1 = 0;
-	int Prev2 = 0;
-	while (counter > 0){
+void PrintFibonacciSeriesWithRecursion(short Number, int Prev1, int Prev2) {
+	int FebNumber = 0;
+	
+	 ;
+	if (Number > 0){
 	
 		cout << FebNumber   << "   ";
 		Prev1 = FebNumber;
 		FebNumber = Prev2 + Prev1;
 		Prev2 = Prev1;
-		counter--;
+		PrintFibonacciSeriesWithRecursion(Number - 1 , 0, 1);
 	}
 
 }
@@ -24,7 +24,7 @@ void PrintFibonacciSeries(short counter) {
 
 int main() {
 
-	PrintFibonacciSeries(10);
+	PrintFibonacciSeriesWithRecursion(10, 0, 1);
 
 	system("pause>0");
 
