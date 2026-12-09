@@ -11,11 +11,11 @@ void PrintFibonacciSeriesWithRecursion(short Number, int Prev1, int Prev2) {
 	 ;
 	if (Number > 0){
 	
-		cout << FebNumber   << "   ";
-		Prev1 = FebNumber;
 		FebNumber = Prev2 + Prev1;
 		Prev2 = Prev1;
-		PrintFibonacciSeriesWithRecursion(Number - 1 , 0, 1);
+		Prev1 = FebNumber;
+		cout << FebNumber << "  "; 
+		PrintFibonacciSeriesWithRecursion(Number - 1 , Prev1, Prev2);
 	}
 
 }
