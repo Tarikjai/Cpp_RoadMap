@@ -6,23 +6,33 @@ using namespace std;
 
 string askString() {
 	string  Text ;
-	 
 	cout << "Please enter the text: ";
-	cin >> Text;
+	getline(cin, Text);
 	return Text;
-
 }
+
 void PrintFirstLetterString(string Text) {
 	 
+	bool  PrintFirstLetterString = true;
+
+	for (int i = 0; i < Text.length(); i++) {
+
+		if (Text[i] != ' ' && PrintFirstLetterString) {
+
+			cout << Text[i] << endl;
+						
+		}
+		PrintFirstLetterString = (Text[i] == ' ' ? true : false);
+
+	}
 }
 
 
 
 int main() {
 
-	string Text = askString(); // MyLib::AskString("Please enter the text: ");
  
-	PrintFirstLetterString(Text);
+	PrintFirstLetterString(askString());
 	 
 
 	system("pause>0");
