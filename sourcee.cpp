@@ -8,7 +8,6 @@ using namespace std;
 void PrintFibonacciSeriesWithRecursion(short Number, int Prev1, int Prev2) {
 	int FebNumber = 0;
 	
-	 ;
 	if (Number > 0){
 	
 		FebNumber = Prev2 + Prev1;
