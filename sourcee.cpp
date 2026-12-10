@@ -4,26 +4,26 @@
 
 using namespace std;
 
+string askString() {
+	string  Text ;
+	 
+	cout << "Please enter the text: ";
+	cin >> Text;
+	return Text;
 
-void PrintFibonacciSeriesWithRecursion(short Number, int Prev1, int Prev2) {
-	int FebNumber = 0;
-	
-	if (Number > 0){
-	
-		FebNumber = Prev2 + Prev1;
-		Prev2 = Prev1;
-		Prev1 = FebNumber;
-		cout << FebNumber << "  "; 
-		PrintFibonacciSeriesWithRecursion(Number - 1 , Prev1, Prev2);
-	}
-
+}
+void PrintFirstLetterString(string Text) {
+	 
 }
 
 
 
 int main() {
 
-	PrintFibonacciSeriesWithRecursion(10, 0, 1);
+	string Text = askString(); // MyLib::AskString("Please enter the text: ");
+ 
+	PrintFirstLetterString(Text);
+	 
 
 	system("pause>0");
 
