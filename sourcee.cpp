@@ -13,18 +13,7 @@ string askString() {
 
 void PrintFirstLetterString(string Text) {
 	 
-	bool  PrintFirstLetterString = true;
 
-	for (int i = 0; i < Text.length(); i++) {
-
-		if (Text[i] != ' ' && PrintFirstLetterString) {
-
-			cout << Text[i] << endl;
-						
-		}
-		PrintFirstLetterString = (Text[i] == ' ' ? true : false);
-
-	}
 }
 
 
