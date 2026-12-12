@@ -6,17 +6,16 @@ using namespace std;
 
  
 
-void PrintFirstLetterString(string Text) {
+void ToUpperCaseFirstLetter(string Text) {
 	 
-	bool PrintFirstLetter = true;
+	bool FirstLetter = true;
 
 	for (int i = 0; i < Text.length(); i++) {
 
-		if (Text[i] != ' ' && PrintFirstLetter){
-			cout << Text[i] << " " << endl;
+		if (Text[i] != ' ' && FirstLetter){
+			 Text[i] << " ez" << endl;
 		}
-
-		PrintFirstLetter = (Text[i] == ' ' ? true : false);
+		FirstLetter = (Text[i] == ' ' ? true : false);
 	}
 }
 
@@ -25,7 +24,7 @@ void PrintFirstLetterString(string Text) {
 int main() {
 
  
-	PrintFirstLetterString(MyLib::AskString("Merci de saisir un string: "));
+	ToUpperCaseFirstLetter(MyLib::AskString("Merci de saisir un string: "));
 	 
 
 	system("pause>0");
