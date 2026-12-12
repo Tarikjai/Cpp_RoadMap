@@ -13,7 +13,7 @@ void ToUpperCaseFirstLetter(string Text) {
 	for (int i = 0; i < Text.length(); i++) {
 
 		if (Text[i] != ' ' && FirstLetter){
-			 Text[i] << " ez" << endl;
+			 Text[i] << " e z" << endl;
 		}
 		FirstLetter = (Text[i] == ' ' ? true : false);
 	}

@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "Cpp_RoadMap\\x64\\Debug\\sourcee.obj",
+            "primary-output": "Cpp_RoadMap\\x64\\Debug\\sourcee.cpp.obj.dt.obj",
             "outputs": [
                 "Cpp_RoadMap\\x64\\Debug\\sourcee.cpp.obj.dt.module.json",
                 "Cpp_RoadMap\\x64\\Debug\\sourcee.cpp.obj.dt.d.json"
