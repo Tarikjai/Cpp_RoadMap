@@ -8,7 +8,7 @@ using namespace std;
 
 
 
-void Print(string Texte) {
+string  Print(string Texte) {
 
 	bool  isFirstLetter = true;
 
@@ -20,13 +20,14 @@ void Print(string Texte) {
 
 		isFirstLetter = (Texte[i] == ' ' ? true : false);
 	}
-	cout << Texte;
-
+	return  Texte;
+	
 }
 
 int main() {
 	string Texte = "Salamo alikom, alikom salam";
+	Texte = Print(Texte);
 
-	Print(Texte);
+	cout << Texte;
 	system("pause>0");
 }
