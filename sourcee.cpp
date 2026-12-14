@@ -15,7 +15,7 @@ string  Print(string Texte) {
 	for (int i = 0; i < Texte.length(); i++) {
 
 		if (Texte[i] != ' ' && isFirstLetter) {
-			Texte[i] = toupper(Texte[i]);;
+			Texte[i] = tolower(Texte[i]);;
 		}
 
 		isFirstLetter = (Texte[i] == ' ' ? true : false);
@@ -25,7 +25,7 @@ string  Print(string Texte) {
 }
 
 int main() {
-	string Texte = "Salamo alikom, alikom salam";
+	string Texte = "Salamo Alikom , Alikom Salam";
 	Texte = Print(Texte);
 
 	cout << Texte;
