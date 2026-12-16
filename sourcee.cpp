@@ -8,26 +8,44 @@ using namespace std;
 
 
 
-string  Print(string Texte) {
+string  StringAfterUpper(string Texte) {
 
 	bool  isFirstLetter = true;
 
 	for (int i = 0; i < Texte.length(); i++) {
 
-		if (Texte[i] != ' ' && isFirstLetter) {
-			Texte[i] = tolower(Texte[i]);;
-		}
-
-		isFirstLetter = (Texte[i] == ' ' ? true : false);
+		 
+			Texte[i] = toupper(Texte[i]);;
+	 
 	}
 	return  Texte;
 	
 }
 
+string  StringAfterLower(string Texte) {
+
+	bool  isFirstLetter = true;
+
+	for (int i = 0; i < Texte.length(); i++) {
+ 
+			Texte[i] = tolower(Texte[i]);;
+		 
+
+		isFirstLetter = (Texte[i] == ' ' ? true : false);
+	}
+	return  Texte;
+
+}
+
 int main() {
 	string Texte = "Salamo Alikom , Alikom Salam";
-	Texte = Print(Texte);
+	Texte = StringAfterUpper(Texte);
 
-	cout << Texte;
+	cout << "\nString After Upper: \n" << Texte;
+
+
+	Texte = StringAfterLower(Texte);
+
+	cout << "\nString After Lower: \n" << Texte;
 	system("pause>0");
 }
