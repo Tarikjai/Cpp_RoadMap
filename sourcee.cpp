@@ -46,6 +46,6 @@ int main() {
 
 	Texte = StringAfterLower(Texte);
 
-	cout << "\nString After Lower: \n" << Texte;
+	cout << "\nString After Lower : \n" << Texte;
 	system("pause>0");
 }
