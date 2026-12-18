@@ -6,7 +6,7 @@ using namespace std;
 
 
 
-string UpperAllLeters(string Texte) {
+string InvertAllLetters(string Texte) {
 	for (int i = 0; i < Texte.length(); i++) {
 
 		Texte[i] = toupper(Texte[i]);
@@ -16,7 +16,7 @@ string UpperAllLeters(string Texte) {
 }
 
 
-string LowerAllLeters(string Texte) {
+string InvertLetter(string Texte) {
 	for (int i = 0; i < Texte.length(); i++) {
 
 		Texte[i] = tolower(Texte[i]);
@@ -32,10 +32,10 @@ int main() {
 
 	string  Texte = MyLib::Ask("Please  Enter Your String?\n");
 
-	cout << "\nString after Upper : \n" << UpperAllLeters(Texte);
+	cout << "\nString after Upper : \n" << InvertAllLetters(Texte);
 
 	cout << "\n";
 
-	cout << "\nString after Lower : \n" << LowerAllLeters(Texte);
+	cout << "\nString after Lower : \n" << InvertLetter(Texte);
 	system("pause>0");
 }
